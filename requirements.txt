@@ -1,0 +1,13 @@
+requests
+bs4
+langchain
+langchain-community
+langchain-google-genai
+chromadb
+flask
+google-generativeai
+huggingface_hub
+sentence-transformers
+python-dotenv
+Jinja2
+firebase-admin 
